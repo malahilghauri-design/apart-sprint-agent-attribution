@@ -1,0 +1,5 @@
+851efa6048a4b57efccaaec1968ee7d3bf386f32d3003a0a1a6e2b2256d01cc9  Apart-Report-Malahil-Ghauri.pdf
+76ccc77f1001315791ab5c4b1ed5e95d58e59854ca552e151d3d9a2914fb9281  Apart-One-Page-Card-Malahil-Ghauri.pdf
+64ac9c7d704792d92ee7a4a52cb57fc65666f5d9938e854aaef612e714c169de  Apart-Code-and-Data-Malahil-Ghauri.zip
+66149c187bc5f25693c8810910060ef2280d05fe8d9dba1bace6bddc00288d7c  abstract.md
+d9db36beb7e8a226cbc9b3859e5873f8d3a3254d5d7bcbf377d45359dd87d17a  README-SUBMISSION.md

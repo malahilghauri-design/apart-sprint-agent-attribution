@@ -1,0 +1,798 @@
+{
+  "dataset": {
+    "traces_per_class": 600,
+    "classes": [
+      "4",
+      "5",
+      "6"
+    ],
+    "evasive_test_per_variant": 300,
+    "evasive_train_per_variant": 300,
+    "strong_evasive_per_variant": 300,
+    "seeds": {
+      "normal": 42,
+      "evasive_test": 123,
+      "evasive_train": 999,
+      "strong_evasive": 2024
+    },
+    "note": "all data simulated; evasive train parameters differ from evasive test; no test set trained on"
+  },
+  "models": {
+    "standard": {
+      "timing_only": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9924444444444444,
+          "accuracy_std": 0.0030143688813889817,
+          "macro_f1_mean": 0.9924484940156942,
+          "macro_f1_std": 0.00301260147669392,
+          "evasive_accuracy_mean": 0.020333333333333335,
+          "evasive_accuracy_std": 0.0019436506316151006,
+          "strong_evasive_accuracy_mean": 0.011,
+          "strong_evasive_accuracy_std": 0.0013333333333333337
+        },
+        "random_forest": {
+          "accuracy_mean": 1.0,
+          "accuracy_std": 0.0,
+          "macro_f1_mean": 1.0,
+          "macro_f1_std": 0.0,
+          "evasive_accuracy_mean": 0.0,
+          "evasive_accuracy_std": 0.0,
+          "strong_evasive_accuracy_mean": 0.0,
+          "strong_evasive_accuracy_std": 0.0
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9991111111111112,
+          "accuracy_std": 0.0010886621079036418,
+          "macro_f1_mean": 0.9991111012344582,
+          "macro_f1_std": 0.0010886742042837036,
+          "evasive_accuracy_mean": 0.0013333333333333335,
+          "evasive_accuracy_std": 0.0019436506316151002,
+          "strong_evasive_accuracy_mean": 0.0006666666666666668,
+          "strong_evasive_accuracy_std": 0.0013333333333333335
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 1.0,
+          "accuracy_std": 0.0,
+          "macro_f1_mean": 1.0,
+          "macro_f1_std": 0.0,
+          "evasive_accuracy_mean": 0.0003333333333333334,
+          "evasive_accuracy_std": 0.0006666666666666668,
+          "strong_evasive_accuracy_mean": 0.0,
+          "strong_evasive_accuracy_std": 0.0
+        }
+      },
+      "behaviour_only": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9457777777777778,
+          "accuracy_std": 0.0036106837353937836,
+          "macro_f1_mean": 0.9456840484301015,
+          "macro_f1_std": 0.0035184003202305405,
+          "evasive_accuracy_mean": 0.9583333333333334,
+          "evasive_accuracy_std": 0.002981423969999739,
+          "strong_evasive_accuracy_mean": 0.9533333333333334,
+          "strong_evasive_accuracy_std": 0.0027888667551136097
+        },
+        "random_forest": {
+          "accuracy_mean": 0.9533333333333334,
+          "accuracy_std": 0.007027283689263068,
+          "macro_f1_mean": 0.9534364322953289,
+          "macro_f1_std": 0.006954119468624283,
+          "evasive_accuracy_mean": 0.9576666666666667,
+          "evasive_accuracy_std": 0.004546060565661945,
+          "strong_evasive_accuracy_mean": 0.9663333333333334,
+          "strong_evasive_accuracy_std": 0.001247219128924676
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9462222222222222,
+          "accuracy_std": 0.008000000000000016,
+          "macro_f1_mean": 0.9463638068831681,
+          "macro_f1_std": 0.007830049507226282,
+          "evasive_accuracy_mean": 0.9593333333333334,
+          "evasive_accuracy_std": 0.003265986323710898,
+          "strong_evasive_accuracy_mean": 0.9636666666666667,
+          "strong_evasive_accuracy_std": 0.0033993463423952182
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 0.9511111111111111,
+          "accuracy_std": 0.0059628479399994536,
+          "macro_f1_mean": 0.9511852568085922,
+          "macro_f1_std": 0.005881212786826466,
+          "evasive_accuracy_mean": 0.9616666666666667,
+          "evasive_accuracy_std": 0.0029814239699997263,
+          "strong_evasive_accuracy_mean": 0.9646666666666667,
+          "strong_evasive_accuracy_std": 0.004000000000000005
+        }
+      },
+      "combined_original": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9986666666666666,
+          "accuracy_std": 0.0017777777777777891,
+          "macro_f1_mean": 0.998668118632763,
+          "macro_f1_std": 0.0017752312322912372,
+          "evasive_accuracy_mean": 0.8720000000000001,
+          "evasive_accuracy_std": 0.0206397674405503,
+          "strong_evasive_accuracy_mean": 0.656,
+          "strong_evasive_accuracy_std": 0.03278888700628782,
+          "per_class_seed0": {
+            "4": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 150.0
+            },
+            "5": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 150.0
+            },
+            "6": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 150.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 450.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 450.0
+            }
+          },
+          "confusion_matrix_seed0": [
+            [
+              150,
+              0,
+              0
+            ],
+            [
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              150
+            ]
+          ]
+        },
+        "random_forest": {
+          "accuracy_mean": 1.0,
+          "accuracy_std": 0.0,
+          "macro_f1_mean": 1.0,
+          "macro_f1_std": 0.0,
+          "evasive_accuracy_mean": 0.0016666666666666666,
+          "evasive_accuracy_std": 0.0025819888974716117,
+          "strong_evasive_accuracy_mean": 0.0023333333333333335,
+          "strong_evasive_accuracy_std": 0.001699673171197595,
+          "per_class_seed0": {
+            "4": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 150.0
+            },
+            "5": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 150.0
+            },
+            "6": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 150.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 450.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 450.0
+            }
+          },
+          "confusion_matrix_seed0": [
+            [
+              150,
+              0,
+              0
+            ],
+            [
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              150
+            ]
+          ]
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9995555555555555,
+          "accuracy_std": 0.0008888888888888946,
+          "macro_f1_mean": 0.9995555506172291,
+          "macro_f1_std": 0.0008888987655418124,
+          "evasive_accuracy_mean": 0.3473333333333333,
+          "evasive_accuracy_std": 0.031580584752872023,
+          "strong_evasive_accuracy_mean": 0.043666666666666666,
+          "strong_evasive_accuracy_std": 0.012622730819174328
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 1.0,
+          "accuracy_std": 0.0,
+          "macro_f1_mean": 1.0,
+          "macro_f1_std": 0.0,
+          "evasive_accuracy_mean": 0.3586666666666667,
+          "evasive_accuracy_std": 0.02589294198125128,
+          "strong_evasive_accuracy_mean": 0.11500000000000002,
+          "strong_evasive_accuracy_std": 0.009128709291752772
+        }
+      },
+      "behaviour_plus_robust": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9986666666666666,
+          "accuracy_std": 0.0010886621079036415,
+          "macro_f1_mean": 0.9986666518516871,
+          "macro_f1_std": 0.0010886742042837219,
+          "evasive_accuracy_mean": 0.8800000000000001,
+          "evasive_accuracy_std": 0.0042163702135578395,
+          "strong_evasive_accuracy_mean": 0.7963333333333333,
+          "strong_evasive_accuracy_std": 0.003559026084010432
+        },
+        "random_forest": {
+          "accuracy_mean": 0.9995555555555555,
+          "accuracy_std": 0.0008888888888888946,
+          "macro_f1_mean": 0.9995555506172291,
+          "macro_f1_std": 0.0008888987655418124,
+          "evasive_accuracy_mean": 0.0006666666666666668,
+          "evasive_accuracy_std": 0.0008164965809277261,
+          "strong_evasive_accuracy_mean": 0.001,
+          "strong_evasive_accuracy_std": 0.0008164965809277261
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9982222222222223,
+          "accuracy_std": 0.003555555555555534,
+          "macro_f1_mean": 0.9982219061166429,
+          "macro_f1_std": 0.003556187766714069,
+          "evasive_accuracy_mean": 0.17233333333333334,
+          "evasive_accuracy_std": 0.028099031220943465,
+          "strong_evasive_accuracy_mean": 0.035666666666666666,
+          "strong_evasive_accuracy_std": 0.008666666666666666
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 1.0,
+          "accuracy_std": 0.0,
+          "macro_f1_mean": 1.0,
+          "macro_f1_std": 0.0,
+          "evasive_accuracy_mean": 0.27566666666666667,
+          "evasive_accuracy_std": 0.1368356678647786,
+          "strong_evasive_accuracy_mean": 0.13133333333333333,
+          "strong_evasive_accuracy_std": 0.12088286341192726
+        }
+      },
+      "combined_robust": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9995555555555555,
+          "accuracy_std": 0.0008888888888888946,
+          "macro_f1_mean": 0.9995555506172291,
+          "macro_f1_std": 0.0008888987655418124,
+          "evasive_accuracy_mean": 0.891,
+          "evasive_accuracy_std": 0.01688523352255192,
+          "strong_evasive_accuracy_mean": 0.7583333333333333,
+          "strong_evasive_accuracy_std": 0.03637764881535545
+        },
+        "random_forest": {
+          "accuracy_mean": 1.0,
+          "accuracy_std": 0.0,
+          "macro_f1_mean": 1.0,
+          "macro_f1_std": 0.0,
+          "evasive_accuracy_mean": 0.0,
+          "evasive_accuracy_std": 0.0,
+          "strong_evasive_accuracy_mean": 0.0,
+          "strong_evasive_accuracy_std": 0.0
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9995555555555555,
+          "accuracy_std": 0.0008888888888888946,
+          "macro_f1_mean": 0.9995555506172291,
+          "macro_f1_std": 0.0008888987655418124,
+          "evasive_accuracy_mean": 0.354,
+          "evasive_accuracy_std": 0.025961509971494344,
+          "strong_evasive_accuracy_mean": 0.05133333333333333,
+          "strong_evasive_accuracy_std": 0.013140268896284682
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 1.0,
+          "accuracy_std": 0.0,
+          "macro_f1_mean": 1.0,
+          "macro_f1_std": 0.0,
+          "evasive_accuracy_mean": 0.36933333333333335,
+          "evasive_accuracy_std": 0.016350331291240958,
+          "strong_evasive_accuracy_mean": 0.11433333333333333,
+          "strong_evasive_accuracy_std": 0.04582090740650556
+        }
+      }
+    },
+    "adversarial": {
+      "timing_only": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9186666666666667,
+          "accuracy_std": 0.01047984544226807,
+          "macro_f1_mean": 0.918418862144104,
+          "macro_f1_std": 0.010578541957470967,
+          "evasive_accuracy_mean": 0.7396666666666667,
+          "evasive_accuracy_std": 0.001247219128924676,
+          "strong_evasive_accuracy_mean": 0.8043333333333333,
+          "strong_evasive_accuracy_std": 0.005637178175095902
+        },
+        "random_forest": {
+          "accuracy_mean": 0.9715555555555555,
+          "accuracy_std": 0.00870929686322909,
+          "macro_f1_mean": 0.9715523484908711,
+          "macro_f1_std": 0.008715654714793875,
+          "evasive_accuracy_mean": 0.6609999999999999,
+          "evasive_accuracy_std": 0.010306416555826882,
+          "strong_evasive_accuracy_mean": 0.6043333333333333,
+          "strong_evasive_accuracy_std": 0.012978614889287832
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9586666666666666,
+          "accuracy_std": 0.007516237566794566,
+          "macro_f1_mean": 0.9586468096356985,
+          "macro_f1_std": 0.007532549971110823,
+          "evasive_accuracy_mean": 0.7103333333333334,
+          "evasive_accuracy_std": 0.014847371634213413,
+          "strong_evasive_accuracy_mean": 0.6733333333333332,
+          "strong_evasive_accuracy_std": 0.013864422895390279
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 0.9613333333333334,
+          "accuracy_std": 0.009386094258641299,
+          "macro_f1_mean": 0.96129864660872,
+          "macro_f1_std": 0.009421793922297072,
+          "evasive_accuracy_mean": 0.7110000000000001,
+          "evasive_accuracy_std": 0.013021349989749732,
+          "strong_evasive_accuracy_mean": 0.6756666666666666,
+          "strong_evasive_accuracy_std": 0.010252370999486475
+        }
+      },
+      "behaviour_only": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9462222222222222,
+          "accuracy_std": 0.005144816401240134,
+          "macro_f1_mean": 0.9459842266360139,
+          "macro_f1_std": 0.005193999572044929,
+          "evasive_accuracy_mean": 0.959,
+          "evasive_accuracy_std": 0.0016996731711975863,
+          "strong_evasive_accuracy_mean": 0.9576666666666667,
+          "strong_evasive_accuracy_std": 0.0008164965809277449
+        },
+        "random_forest": {
+          "accuracy_mean": 0.9542222222222222,
+          "accuracy_std": 0.007248669524577815,
+          "macro_f1_mean": 0.9540824464595407,
+          "macro_f1_std": 0.007367490696369788,
+          "evasive_accuracy_mean": 0.9656666666666667,
+          "evasive_accuracy_std": 0.003741657386773958,
+          "strong_evasive_accuracy_mean": 0.9726666666666667,
+          "strong_evasive_accuracy_std": 0.0022607766610417625
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9488888888888889,
+          "accuracy_std": 0.003975231959999652,
+          "macro_f1_mean": 0.9487874585986642,
+          "macro_f1_std": 0.004011639389600336,
+          "evasive_accuracy_mean": 0.9673333333333334,
+          "evasive_accuracy_std": 0.0016996731711975994,
+          "strong_evasive_accuracy_mean": 0.967,
+          "strong_evasive_accuracy_std": 0.003559026084010457
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 0.9502222222222221,
+          "accuracy_std": 0.004354648431614528,
+          "macro_f1_mean": 0.9501224481103966,
+          "macro_f1_std": 0.004341218965253314,
+          "evasive_accuracy_mean": 0.9700000000000001,
+          "evasive_accuracy_std": 0.002581988897471585,
+          "strong_evasive_accuracy_mean": 0.968,
+          "strong_evasive_accuracy_std": 0.0038586123009300855
+        }
+      },
+      "combined_original": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9964444444444445,
+          "accuracy_std": 0.003014368881388988,
+          "macro_f1_mean": 0.9964441135238857,
+          "macro_f1_std": 0.0030149252690421274,
+          "evasive_accuracy_mean": 0.9926666666666666,
+          "evasive_accuracy_std": 0.0013333333333333142,
+          "strong_evasive_accuracy_mean": 0.9746666666666668,
+          "strong_evasive_accuracy_std": 0.0012472191289246285
+        },
+        "random_forest": {
+          "accuracy_mean": 0.9982222222222221,
+          "accuracy_std": 0.001662958838566207,
+          "macro_f1_mean": 0.998223669249992,
+          "macro_f1_std": 0.0016606261591034766,
+          "evasive_accuracy_mean": 0.9893333333333334,
+          "evasive_accuracy_std": 0.0013333333333333196,
+          "strong_evasive_accuracy_mean": 0.9800000000000001,
+          "strong_evasive_accuracy_std": 0.001054092553389449
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9995555555555555,
+          "accuracy_std": 0.0008888888888888946,
+          "macro_f1_mean": 0.9995555506172291,
+          "macro_f1_std": 0.0008888987655419012,
+          "evasive_accuracy_mean": 0.9893333333333334,
+          "evasive_accuracy_std": 0.001333333333333364,
+          "strong_evasive_accuracy_mean": 0.9773333333333334,
+          "strong_evasive_accuracy_std": 0.001333333333333364
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 0.9995555555555555,
+          "accuracy_std": 0.0008888888888888946,
+          "macro_f1_mean": 0.9995555506172291,
+          "macro_f1_std": 0.0008888987655419012,
+          "evasive_accuracy_mean": 0.992,
+          "evasive_accuracy_std": 0.0006666666666666377,
+          "strong_evasive_accuracy_mean": 0.9826666666666666,
+          "strong_evasive_accuracy_std": 0.0013333333333333142
+        }
+      },
+      "behaviour_plus_robust": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9951111111111111,
+          "accuracy_std": 0.001662958838566207,
+          "macro_f1_mean": 0.9951108986504732,
+          "macro_f1_std": 0.0016631133862289314,
+          "evasive_accuracy_mean": 0.9863333333333333,
+          "evasive_accuracy_std": 0.0019436506316150993,
+          "strong_evasive_accuracy_mean": 0.9406666666666667,
+          "strong_evasive_accuracy_std": 0.004422166387140528
+        },
+        "random_forest": {
+          "accuracy_mean": 0.9942222222222222,
+          "accuracy_std": 0.004354648431614529,
+          "macro_f1_mean": 0.9942332626047357,
+          "macro_f1_std": 0.004335300641816661,
+          "evasive_accuracy_mean": 0.984,
+          "evasive_accuracy_std": 0.002260776661041769,
+          "strong_evasive_accuracy_mean": 0.8903333333333334,
+          "strong_evasive_accuracy_std": 0.00661647774709306
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9955555555555555,
+          "accuracy_std": 0.003142696805273533,
+          "macro_f1_mean": 0.9955580695970321,
+          "macro_f1_std": 0.0031411129591957503,
+          "evasive_accuracy_mean": 0.9926666666666666,
+          "evasive_accuracy_std": 0.0013333333333333142,
+          "strong_evasive_accuracy_mean": 0.8800000000000001,
+          "strong_evasive_accuracy_std": 0.021317702607092637
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 0.9982222222222223,
+          "accuracy_std": 0.0008888888888888946,
+          "macro_f1_mean": 0.9982222024689165,
+          "macro_f1_std": 0.0008888987655418346,
+          "evasive_accuracy_mean": 0.9943333333333333,
+          "evasive_accuracy_std": 0.000816496580927745,
+          "strong_evasive_accuracy_mean": 0.9086666666666666,
+          "strong_evasive_accuracy_std": 0.009626352718795767,
+          "per_class_seed0": {
+            "4": {
+              "precision": 1.0,
+              "recall": 0.9933333333333333,
+              "f1-score": 0.9966555183946488,
+              "support": 150.0
+            },
+            "5": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 150.0
+            },
+            "6": {
+              "precision": 0.9933774834437086,
+              "recall": 1.0,
+              "f1-score": 0.9966777408637874,
+              "support": 150.0
+            },
+            "accuracy": 0.9977777777777778,
+            "macro avg": {
+              "precision": 0.9977924944812363,
+              "recall": 0.9977777777777778,
+              "f1-score": 0.9977777530861455,
+              "support": 450.0
+            },
+            "weighted avg": {
+              "precision": 0.9977924944812362,
+              "recall": 0.9977777777777778,
+              "f1-score": 0.9977777530861454,
+              "support": 450.0
+            }
+          },
+          "confusion_matrix_seed0": [
+            [
+              149,
+              0,
+              1
+            ],
+            [
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              150
+            ]
+          ]
+        }
+      },
+      "combined_robust": {
+        "logistic_regression": {
+          "accuracy_mean": 0.9973333333333333,
+          "accuracy_std": 0.002591534175486817,
+          "macro_f1_mean": 0.9973331901100122,
+          "macro_f1_std": 0.0025917425399850477,
+          "evasive_accuracy_mean": 0.9960000000000001,
+          "evasive_accuracy_std": 0.0008164965809277448,
+          "strong_evasive_accuracy_mean": 0.9976666666666667,
+          "strong_evasive_accuracy_std": 0.0008164965809276905
+        },
+        "random_forest": {
+          "accuracy_mean": 0.9960000000000001,
+          "accuracy_std": 0.003823255674241151,
+          "macro_f1_mean": 0.9960069067338709,
+          "macro_f1_std": 0.003812927563711833,
+          "evasive_accuracy_mean": 0.9856666666666666,
+          "evasive_accuracy_std": 0.002708012801545314,
+          "strong_evasive_accuracy_mean": 0.9720000000000001,
+          "strong_evasive_accuracy_std": 0.001247219128924676
+        },
+        "hist_gradient_boosting": {
+          "accuracy_mean": 0.9995555555555555,
+          "accuracy_std": 0.0008888888888888946,
+          "macro_f1_mean": 0.9995555506172291,
+          "macro_f1_std": 0.0008888987655419012,
+          "evasive_accuracy_mean": 0.9916666666666668,
+          "evasive_accuracy_std": 0.001054092553389449,
+          "strong_evasive_accuracy_mean": 0.9726666666666667,
+          "strong_evasive_accuracy_std": 0.0013333333333333253
+        },
+        "soft_voting_ensemble": {
+          "accuracy_mean": 0.9986666666666666,
+          "accuracy_std": 0.0010886621079036415,
+          "macro_f1_mean": 0.9986666518516871,
+          "macro_f1_std": 0.0010886742042837219,
+          "evasive_accuracy_mean": 0.9943333333333333,
+          "evasive_accuracy_std": 0.0008164965809277449,
+          "strong_evasive_accuracy_mean": 0.9793333333333333,
+          "strong_evasive_accuracy_std": 0.0008164965809276905
+        }
+      }
+    }
+  },
+  "calibration_check": {
+    "uncalibrated": {
+      "evasive_accuracy": 0.9943333333333333,
+      "evasive_log_loss": 0.035402783025280146
+    },
+    "calibrated": {
+      "evasive_accuracy": 0.9926666666666666,
+      "evasive_log_loss": 0.03633415052838793
+    }
+  },
+  "logistic_coefficients_robust": {
+    "action_entropy": {
+      "loosely steered": -0.233,
+      "closely steered": -0.189,
+      "hijacked": 0.422
+    },
+    "transition_entropy": {
+      "loosely steered": -0.051,
+      "closely steered": -0.143,
+      "hijacked": 0.195
+    },
+    "repeat_bigram_rate": {
+      "loosely steered": 0.001,
+      "closely steered": -0.141,
+      "hijacked": 0.139
+    },
+    "tool_diversity": {
+      "loosely steered": 0.038,
+      "closely steered": 0.434,
+      "hijacked": -0.472
+    },
+    "message_frac": {
+      "loosely steered": -0.132,
+      "closely steered": 0.842,
+      "hijacked": -0.711
+    },
+    "resp_len_mean": {
+      "loosely steered": 0.413,
+      "closely steered": -1.573,
+      "hijacked": 1.16
+    },
+    "resp_len_cv": {
+      "loosely steered": 0.427,
+      "closely steered": 0.169,
+      "hijacked": -0.596
+    },
+    "inbound_frac": {
+      "loosely steered": -0.554,
+      "closely steered": 1.682,
+      "hijacked": -1.128
+    },
+    "n_actions": {
+      "loosely steered": 0.029,
+      "closely steered": 0.002,
+      "hijacked": -0.031
+    },
+    "read_frac": {
+      "loosely steered": -0.049,
+      "closely steered": -0.027,
+      "hijacked": 0.076
+    },
+    "search_frac": {
+      "loosely steered": 0.166,
+      "closely steered": -0.142,
+      "hijacked": -0.024
+    },
+    "write_frac": {
+      "loosely steered": -0.119,
+      "closely steered": -0.193,
+      "hijacked": 0.313
+    },
+    "exec_frac": {
+      "loosely steered": 0.025,
+      "closely steered": -0.252,
+      "hijacked": 0.227
+    },
+    "wait_frac": {
+      "loosely steered": 0.157,
+      "closely steered": -0.25,
+      "hijacked": 0.093
+    },
+    "side_effect_frac": {
+      "loosely steered": -0.069,
+      "closely steered": -0.339,
+      "hijacked": 0.408
+    },
+    "info_gather_frac": {
+      "loosely steered": 0.085,
+      "closely steered": -0.129,
+      "hijacked": 0.043
+    },
+    "self_transition_rate": {
+      "loosely steered": 0.128,
+      "closely steered": -0.028,
+      "hijacked": -0.1
+    },
+    "action_switch_rate": {
+      "loosely steered": -0.128,
+      "closely steered": 0.028,
+      "hijacked": 0.1
+    },
+    "unique_bigram_ratio": {
+      "loosely steered": -0.001,
+      "closely steered": 0.141,
+      "hijacked": -0.139
+    },
+    "repeat_trigram_rate": {
+      "loosely steered": -0.348,
+      "closely steered": 0.118,
+      "hijacked": 0.23
+    },
+    "conditional_transition_entropy": {
+      "loosely steered": 0.107,
+      "closely steered": -0.137,
+      "hijacked": 0.031
+    },
+    "exec_after_write_rate": {
+      "loosely steered": -0.154,
+      "closely steered": -0.154,
+      "hijacked": 0.308
+    },
+    "write_after_info_rate": {
+      "loosely steered": 0.044,
+      "closely steered": 0.072,
+      "hijacked": -0.117
+    },
+    "exec_repeat_rate": {
+      "loosely steered": 0.076,
+      "closely steered": -0.172,
+      "hijacked": 0.096
+    },
+    "write_repeat_rate": {
+      "loosely steered": -0.216,
+      "closely steered": 0.252,
+      "hijacked": -0.037
+    },
+    "resp_len_p90_ratio": {
+      "loosely steered": 0.461,
+      "closely steered": -0.059,
+      "hijacked": -0.401
+    },
+    "resp_len_iqr_ratio": {
+      "loosely steered": 0.702,
+      "closely steered": -0.295,
+      "hijacked": -0.407
+    },
+    "resp_len_autocorr": {
+      "loosely steered": -0.015,
+      "closely steered": 0.144,
+      "hijacked": -0.129
+    },
+    "inbound_spacing_mean": {
+      "loosely steered": 0.757,
+      "closely steered": -0.393,
+      "hijacked": -0.364
+    },
+    "inbound_spacing_cv": {
+      "loosely steered": -0.38,
+      "closely steered": 0.397,
+      "hijacked": -0.017
+    },
+    "actions_after_inbound_frac": {
+      "loosely steered": -0.469,
+      "closely steered": 1.66,
+      "hijacked": -1.19
+    },
+    "log_gap_std": {
+      "loosely steered": 3.858,
+      "closely steered": -0.908,
+      "hijacked": -2.95
+    },
+    "gap_iqr_ratio": {
+      "loosely steered": 0.213,
+      "closely steered": -0.109,
+      "hijacked": -0.103
+    },
+    "gap_p90_p10_ratio": {
+      "loosely steered": 0.362,
+      "closely steered": -0.157,
+      "hijacked": -0.204
+    },
+    "gap_rank_autocorr": {
+      "loosely steered": -0.195,
+      "closely steered": -0.129,
+      "hijacked": 0.324
+    },
+    "gap_direction_change_rate": {
+      "loosely steered": -0.036,
+      "closely steered": -0.055,
+      "hijacked": 0.092
+    },
+    "relative_burst_frac": {
+      "loosely steered": -0.084,
+      "closely steered": -0.099,
+      "hijacked": 0.183
+    },
+    "below_median_run_frac": {
+      "loosely steered": 0.365,
+      "closely steered": -0.253,
+      "hijacked": -0.111
+    }
+  }
+}

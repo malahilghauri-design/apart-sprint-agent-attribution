@@ -1,0 +1,2103 @@
+{
+  "scope": "All data simulated. Five seed table from results/metrics.json: 1800 normal traces, 450 test traces per split seed, 600 evasive test traces, 600 strong evasive traces. Latency and paired tests retrain 11 named conditions on split seed 0 with simulator seeds 42, 123, 999 and 2024, matching src/train.py.",
+  "feature_counts": {
+    "timing_only": 11,
+    "behaviour_only": 9,
+    "combined_original": 20,
+    "behaviour_plus_robust": 38,
+    "combined_robust": 49
+  },
+  "simulation_and_feature_cost": {
+    "simulate_s_for_3600_traces": 1.6761625889998868,
+    "feature_extract_s_for_3600_traces": 8.988122830000066,
+    "feature_extract_ms_per_trace": 2.4967007861111292,
+    "n_traces": 3600
+  },
+  "five_seed_model_comparison": [
+    {
+      "regime": "adversarial",
+      "feature_set": "combined_robust",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9973333333333333,
+      "accuracy_std": 0.002591534175486817,
+      "accuracy_seed_ci95": [
+        0.9950617534730316,
+        0.999604913193635
+      ],
+      "macro_f1_mean": 0.9973331901100122,
+      "evasive_accuracy_mean": 0.9960000000000001,
+      "evasive_accuracy_std": 0.0008164965809277448,
+      "evasive_seed_ci95": [
+        0.9952843091915267,
+        0.9967156908084736
+      ],
+      "strong_evasive_accuracy_mean": 0.9976666666666667,
+      "strong_evasive_accuracy_std": 0.0008164965809276905,
+      "strong_seed_ci95": [
+        0.9969509758581934,
+        0.99838235747514
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "behaviour_plus_robust",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 0.9982222222222223,
+      "accuracy_std": 0.0008888888888888946,
+      "accuracy_seed_ci95": [
+        0.9974430767580624,
+        0.9990013676863823
+      ],
+      "macro_f1_mean": 0.9982222024689165,
+      "evasive_accuracy_mean": 0.9943333333333333,
+      "evasive_accuracy_std": 0.000816496580927745,
+      "evasive_seed_ci95": [
+        0.9936176425248598,
+        0.9950490241418067
+      ],
+      "strong_evasive_accuracy_mean": 0.9086666666666666,
+      "strong_evasive_accuracy_std": 0.009626352718795767,
+      "strong_seed_ci95": [
+        0.9002287964772566,
+        0.9171045368560766
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "combined_robust",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 0.9986666666666666,
+      "accuracy_std": 0.0010886621079036415,
+      "accuracy_seed_ci95": [
+        0.9977124122553687,
+        0.9996209210779645
+      ],
+      "macro_f1_mean": 0.9986666518516871,
+      "evasive_accuracy_mean": 0.9943333333333333,
+      "evasive_accuracy_std": 0.0008164965809277449,
+      "evasive_seed_ci95": [
+        0.9936176425248598,
+        0.9950490241418067
+      ],
+      "strong_evasive_accuracy_mean": 0.9793333333333333,
+      "strong_evasive_accuracy_std": 0.0008164965809276905,
+      "strong_seed_ci95": [
+        0.9786176425248599,
+        0.9800490241418066
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "combined_original",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9964444444444445,
+      "accuracy_std": 0.003014368881388988,
+      "accuracy_seed_ci95": [
+        0.9938022336230505,
+        0.9990866552658384
+      ],
+      "macro_f1_mean": 0.9964441135238857,
+      "evasive_accuracy_mean": 0.9926666666666666,
+      "evasive_accuracy_std": 0.0013333333333333142,
+      "evasive_seed_ci95": [
+        0.9914979484704267,
+        0.9938353848629065
+      ],
+      "strong_evasive_accuracy_mean": 0.9746666666666668,
+      "strong_evasive_accuracy_std": 0.0012472191289246285,
+      "strong_seed_ci95": [
+        0.9735734308986623,
+        0.9757599024346713
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "behaviour_plus_robust",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9955555555555555,
+      "accuracy_std": 0.003142696805273533,
+      "accuracy_seed_ci95": [
+        0.9928008603493644,
+        0.9983102507617466
+      ],
+      "macro_f1_mean": 0.9955580695970321,
+      "evasive_accuracy_mean": 0.9926666666666666,
+      "evasive_accuracy_std": 0.0013333333333333142,
+      "evasive_seed_ci95": [
+        0.9914979484704267,
+        0.9938353848629065
+      ],
+      "strong_evasive_accuracy_mean": 0.8800000000000001,
+      "strong_evasive_accuracy_std": 0.021317702607092637,
+      "strong_seed_ci95": [
+        0.8613142097957953,
+        0.8986857902042049
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "combined_original",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 0.9995555555555555,
+      "accuracy_std": 0.0008888888888888946,
+      "accuracy_seed_ci95": [
+        0.9987764100913956,
+        1.0
+      ],
+      "macro_f1_mean": 0.9995555506172291,
+      "evasive_accuracy_mean": 0.992,
+      "evasive_accuracy_std": 0.0006666666666666377,
+      "evasive_seed_ci95": [
+        0.9914156409018801,
+        0.9925843590981199
+      ],
+      "strong_evasive_accuracy_mean": 0.9826666666666666,
+      "strong_evasive_accuracy_std": 0.0013333333333333142,
+      "strong_seed_ci95": [
+        0.9814979484704267,
+        0.9838353848629064
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "combined_robust",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9995555555555555,
+      "accuracy_std": 0.0008888888888888946,
+      "accuracy_seed_ci95": [
+        0.9987764100913956,
+        1.0
+      ],
+      "macro_f1_mean": 0.9995555506172291,
+      "evasive_accuracy_mean": 0.9916666666666668,
+      "evasive_accuracy_std": 0.001054092553389449,
+      "evasive_seed_ci95": [
+        0.9907427138059164,
+        0.9925906195274172
+      ],
+      "strong_evasive_accuracy_mean": 0.9726666666666667,
+      "strong_evasive_accuracy_std": 0.0013333333333333253,
+      "strong_seed_ci95": [
+        0.9714979484704268,
+        0.9738353848629066
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "combined_original",
+      "model": "random_forest",
+      "accuracy_mean": 0.9982222222222221,
+      "accuracy_std": 0.001662958838566207,
+      "accuracy_seed_ci95": [
+        0.9967645745315494,
+        0.9996798699128948
+      ],
+      "macro_f1_mean": 0.998223669249992,
+      "evasive_accuracy_mean": 0.9893333333333334,
+      "evasive_accuracy_std": 0.0013333333333333196,
+      "evasive_seed_ci95": [
+        0.9881646151370935,
+        0.9905020515295733
+      ],
+      "strong_evasive_accuracy_mean": 0.9800000000000001,
+      "strong_evasive_accuracy_std": 0.001054092553389449,
+      "strong_seed_ci95": [
+        0.9790760471392497,
+        0.9809239528607505
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "combined_original",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9995555555555555,
+      "accuracy_std": 0.0008888888888888946,
+      "accuracy_seed_ci95": [
+        0.9987764100913956,
+        1.0
+      ],
+      "macro_f1_mean": 0.9995555506172291,
+      "evasive_accuracy_mean": 0.9893333333333334,
+      "evasive_accuracy_std": 0.001333333333333364,
+      "evasive_seed_ci95": [
+        0.9881646151370935,
+        0.9905020515295733
+      ],
+      "strong_evasive_accuracy_mean": 0.9773333333333334,
+      "strong_evasive_accuracy_std": 0.001333333333333364,
+      "strong_seed_ci95": [
+        0.9761646151370935,
+        0.9785020515295733
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "behaviour_plus_robust",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9951111111111111,
+      "accuracy_std": 0.001662958838566207,
+      "accuracy_seed_ci95": [
+        0.9936534634204384,
+        0.9965687588017837
+      ],
+      "macro_f1_mean": 0.9951108986504732,
+      "evasive_accuracy_mean": 0.9863333333333333,
+      "evasive_accuracy_std": 0.0019436506316150993,
+      "evasive_seed_ci95": [
+        0.984629648438107,
+        0.9880370182285596
+      ],
+      "strong_evasive_accuracy_mean": 0.9406666666666667,
+      "strong_evasive_accuracy_std": 0.004422166387140528,
+      "strong_seed_ci95": [
+        0.936790466924078,
+        0.9445428664092553
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "combined_robust",
+      "model": "random_forest",
+      "accuracy_mean": 0.9960000000000001,
+      "accuracy_std": 0.003823255674241151,
+      "accuracy_seed_ci95": [
+        0.9926487686434778,
+        0.9993512313565224
+      ],
+      "macro_f1_mean": 0.9960069067338709,
+      "evasive_accuracy_mean": 0.9856666666666666,
+      "evasive_accuracy_std": 0.002708012801545314,
+      "evasive_seed_ci95": [
+        0.9832929887890541,
+        0.988040344544279
+      ],
+      "strong_evasive_accuracy_mean": 0.9720000000000001,
+      "strong_evasive_accuracy_std": 0.001247219128924676,
+      "strong_seed_ci95": [
+        0.9709067642319955,
+        0.9730932357680047
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "behaviour_plus_robust",
+      "model": "random_forest",
+      "accuracy_mean": 0.9942222222222222,
+      "accuracy_std": 0.004354648431614529,
+      "accuracy_seed_ci95": [
+        0.9904052045770306,
+        0.9980392398674138
+      ],
+      "macro_f1_mean": 0.9942332626047357,
+      "evasive_accuracy_mean": 0.984,
+      "evasive_accuracy_std": 0.002260776661041769,
+      "evasive_seed_ci95": [
+        0.9820183418839545,
+        0.9859816581160454
+      ],
+      "strong_evasive_accuracy_mean": 0.8903333333333334,
+      "strong_evasive_accuracy_std": 0.00661647774709306,
+      "strong_seed_ci95": [
+        0.8845337348798005,
+        0.8961329317868664
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "behaviour_only",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 0.9502222222222221,
+      "accuracy_std": 0.004354648431614528,
+      "accuracy_seed_ci95": [
+        0.9464052045770305,
+        0.9540392398674137
+      ],
+      "macro_f1_mean": 0.9501224481103966,
+      "evasive_accuracy_mean": 0.9700000000000001,
+      "evasive_accuracy_std": 0.002581988897471585,
+      "evasive_seed_ci95": [
+        0.9677367869447768,
+        0.9722632130552233
+      ],
+      "strong_evasive_accuracy_mean": 0.968,
+      "strong_evasive_accuracy_std": 0.0038586123009300855,
+      "strong_seed_ci95": [
+        0.964617777193751,
+        0.971382222806249
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "behaviour_only",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9488888888888889,
+      "accuracy_std": 0.003975231959999652,
+      "accuracy_seed_ci95": [
+        0.9454044444444444,
+        0.9523733333333334
+      ],
+      "macro_f1_mean": 0.9487874585986642,
+      "evasive_accuracy_mean": 0.9673333333333334,
+      "evasive_accuracy_std": 0.0016996731711975994,
+      "evasive_seed_ci95": [
+        0.9658435041112038,
+        0.968823162555463
+      ],
+      "strong_evasive_accuracy_mean": 0.967,
+      "strong_evasive_accuracy_std": 0.003559026084010457,
+      "strong_seed_ci95": [
+        0.9638803760910434,
+        0.9701196239089566
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "behaviour_only",
+      "model": "random_forest",
+      "accuracy_mean": 0.9542222222222222,
+      "accuracy_std": 0.007248669524577815,
+      "accuracy_seed_ci95": [
+        0.9478684832432944,
+        0.96057596120115
+      ],
+      "macro_f1_mean": 0.9540824464595407,
+      "evasive_accuracy_mean": 0.9656666666666667,
+      "evasive_accuracy_std": 0.003741657386773958,
+      "evasive_seed_ci95": [
+        0.9623869593626531,
+        0.9689463739706803
+      ],
+      "strong_evasive_accuracy_mean": 0.9726666666666667,
+      "strong_evasive_accuracy_std": 0.0022607766610417625,
+      "strong_seed_ci95": [
+        0.9706850085506212,
+        0.9746483247827121
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "behaviour_only",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 0.9511111111111111,
+      "accuracy_std": 0.0059628479399994536,
+      "accuracy_seed_ci95": [
+        0.9458844444444444,
+        0.9563377777777778
+      ],
+      "macro_f1_mean": 0.9511852568085922,
+      "evasive_accuracy_mean": 0.9616666666666667,
+      "evasive_accuracy_std": 0.0029814239699997263,
+      "evasive_seed_ci95": [
+        0.9590533333333333,
+        0.96428
+      ],
+      "strong_evasive_accuracy_mean": 0.9646666666666667,
+      "strong_evasive_accuracy_std": 0.004000000000000005,
+      "strong_seed_ci95": [
+        0.961160512077947,
+        0.9681728212553864
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "behaviour_only",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9462222222222222,
+      "accuracy_std": 0.008000000000000016,
+      "accuracy_seed_ci95": [
+        0.9392099130447829,
+        0.9532345313996615
+      ],
+      "macro_f1_mean": 0.9463638068831681,
+      "evasive_accuracy_mean": 0.9593333333333334,
+      "evasive_accuracy_std": 0.003265986323710898,
+      "evasive_seed_ci95": [
+        0.9564705700994397,
+        0.962196096567227
+      ],
+      "strong_evasive_accuracy_mean": 0.9636666666666667,
+      "strong_evasive_accuracy_std": 0.0033993463423952182,
+      "strong_seed_ci95": [
+        0.9606870082224076,
+        0.9666463251109257
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "behaviour_only",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9462222222222222,
+      "accuracy_std": 0.005144816401240134,
+      "accuracy_seed_ci95": [
+        0.9417125918138901,
+        0.9507318526305543
+      ],
+      "macro_f1_mean": 0.9459842266360139,
+      "evasive_accuracy_mean": 0.959,
+      "evasive_accuracy_std": 0.0016996731711975863,
+      "evasive_seed_ci95": [
+        0.9575101707778705,
+        0.9604898292221294
+      ],
+      "strong_evasive_accuracy_mean": 0.9576666666666667,
+      "strong_evasive_accuracy_std": 0.0008164965809277449,
+      "strong_seed_ci95": [
+        0.9569509758581932,
+        0.9583823574751401
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "behaviour_only",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9457777777777778,
+      "accuracy_std": 0.0036106837353937836,
+      "accuracy_seed_ci95": [
+        0.9426128739409613,
+        0.9489426816145944
+      ],
+      "macro_f1_mean": 0.9456840484301015,
+      "evasive_accuracy_mean": 0.9583333333333334,
+      "evasive_accuracy_std": 0.002981423969999739,
+      "evasive_seed_ci95": [
+        0.95572,
+        0.9609466666666667
+      ],
+      "strong_evasive_accuracy_mean": 0.9533333333333334,
+      "strong_evasive_accuracy_std": 0.0027888667551136097,
+      "strong_seed_ci95": [
+        0.950888783840641,
+        0.9557778828260257
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "behaviour_only",
+      "model": "random_forest",
+      "accuracy_mean": 0.9533333333333334,
+      "accuracy_std": 0.007027283689263068,
+      "accuracy_seed_ci95": [
+        0.9471736475949972,
+        0.9594930190716695
+      ],
+      "macro_f1_mean": 0.9534364322953289,
+      "evasive_accuracy_mean": 0.9576666666666667,
+      "evasive_accuracy_std": 0.004546060565661945,
+      "evasive_seed_ci95": [
+        0.9536818688884434,
+        0.9616514644448899
+      ],
+      "strong_evasive_accuracy_mean": 0.9663333333333334,
+      "strong_evasive_accuracy_std": 0.001247219128924676,
+      "strong_seed_ci95": [
+        0.9652400975653288,
+        0.967426569101338
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "combined_robust",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9995555555555555,
+      "accuracy_std": 0.0008888888888888946,
+      "accuracy_seed_ci95": [
+        0.9987764100913956,
+        1.0
+      ],
+      "macro_f1_mean": 0.9995555506172291,
+      "evasive_accuracy_mean": 0.891,
+      "evasive_accuracy_std": 0.01688523352255192,
+      "evasive_seed_ci95": [
+        0.8761994402508254,
+        0.9058005597491746
+      ],
+      "strong_evasive_accuracy_mean": 0.7583333333333333,
+      "strong_evasive_accuracy_std": 0.03637764881535545,
+      "strong_seed_ci95": [
+        0.7264469182531355,
+        0.7902197484135312
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "behaviour_plus_robust",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9986666666666666,
+      "accuracy_std": 0.0010886621079036415,
+      "accuracy_seed_ci95": [
+        0.9977124122553687,
+        0.9996209210779645
+      ],
+      "macro_f1_mean": 0.9986666518516871,
+      "evasive_accuracy_mean": 0.8800000000000001,
+      "evasive_accuracy_std": 0.0042163702135578395,
+      "evasive_seed_ci95": [
+        0.8763041885569984,
+        0.8836958114430018
+      ],
+      "strong_evasive_accuracy_mean": 0.7963333333333333,
+      "strong_evasive_accuracy_std": 0.003559026084010432,
+      "strong_seed_ci95": [
+        0.7932137094243767,
+        0.7994529572422899
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "combined_original",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9986666666666666,
+      "accuracy_std": 0.0017777777777777891,
+      "accuracy_seed_ci95": [
+        0.9971083757383468,
+        1.0
+      ],
+      "macro_f1_mean": 0.998668118632763,
+      "evasive_accuracy_mean": 0.8720000000000001,
+      "evasive_accuracy_std": 0.0206397674405503,
+      "evasive_seed_ci95": [
+        0.8539084461695521,
+        0.8900915538304481
+      ],
+      "strong_evasive_accuracy_mean": 0.656,
+      "strong_evasive_accuracy_std": 0.03278888700628782,
+      "strong_seed_ci95": [
+        0.6272592733409733,
+        0.6847407266590267
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "timing_only",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9186666666666667,
+      "accuracy_std": 0.01047984544226807,
+      "accuracy_seed_ci95": [
+        0.9094806771200464,
+        0.927852656213287
+      ],
+      "macro_f1_mean": 0.918418862144104,
+      "evasive_accuracy_mean": 0.7396666666666667,
+      "evasive_accuracy_std": 0.001247219128924676,
+      "evasive_seed_ci95": [
+        0.7385734308986621,
+        0.7407599024346713
+      ],
+      "strong_evasive_accuracy_mean": 0.8043333333333333,
+      "strong_evasive_accuracy_std": 0.005637178175095902,
+      "strong_seed_ci95": [
+        0.7993921288018226,
+        0.809274537864844
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "timing_only",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 0.9613333333333334,
+      "accuracy_std": 0.009386094258641299,
+      "accuracy_seed_ci95": [
+        0.9531060589695607,
+        0.9695606076971061
+      ],
+      "macro_f1_mean": 0.96129864660872,
+      "evasive_accuracy_mean": 0.7110000000000001,
+      "evasive_accuracy_std": 0.013021349989749732,
+      "evasive_seed_ci95": [
+        0.6995862834955286,
+        0.7224137165044715
+      ],
+      "strong_evasive_accuracy_mean": 0.6756666666666666,
+      "strong_evasive_accuracy_std": 0.010252370999486475,
+      "strong_seed_ci95": [
+        0.6666800672603902,
+        0.6846532660729431
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "timing_only",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9586666666666666,
+      "accuracy_std": 0.007516237566794566,
+      "accuracy_seed_ci95": [
+        0.9520783939579855,
+        0.9652549393753476
+      ],
+      "macro_f1_mean": 0.9586468096356985,
+      "evasive_accuracy_mean": 0.7103333333333334,
+      "evasive_accuracy_std": 0.014847371634213413,
+      "evasive_seed_ci95": [
+        0.6973190382869024,
+        0.7233476283797643
+      ],
+      "strong_evasive_accuracy_mean": 0.6733333333333332,
+      "strong_evasive_accuracy_std": 0.013864422895390279,
+      "strong_seed_ci95": [
+        0.6611806308446776,
+        0.6854860358219889
+      ]
+    },
+    {
+      "regime": "adversarial",
+      "feature_set": "timing_only",
+      "model": "random_forest",
+      "accuracy_mean": 0.9715555555555555,
+      "accuracy_std": 0.00870929686322909,
+      "accuracy_seed_ci95": [
+        0.9639215202651724,
+        0.9791895908459386
+      ],
+      "macro_f1_mean": 0.9715523484908711,
+      "evasive_accuracy_mean": 0.6609999999999999,
+      "evasive_accuracy_std": 0.010306416555826882,
+      "evasive_seed_ci95": [
+        0.6519660275748828,
+        0.6700339724251171
+      ],
+      "strong_evasive_accuracy_mean": 0.6043333333333333,
+      "strong_evasive_accuracy_std": 0.012978614889287832,
+      "strong_seed_ci95": [
+        0.5929570757960078,
+        0.6157095908706588
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "combined_robust",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "accuracy_seed_ci95": [
+        1.0,
+        1.0
+      ],
+      "macro_f1_mean": 1.0,
+      "evasive_accuracy_mean": 0.36933333333333335,
+      "evasive_accuracy_std": 0.016350331291240958,
+      "evasive_seed_ci95": [
+        0.3550016360623655,
+        0.3836650306043012
+      ],
+      "strong_evasive_accuracy_mean": 0.11433333333333333,
+      "strong_evasive_accuracy_std": 0.04582090740650556,
+      "strong_seed_ci95": [
+        0.07416953714267868,
+        0.15449712952398797
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "combined_original",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "accuracy_seed_ci95": [
+        1.0,
+        1.0
+      ],
+      "macro_f1_mean": 1.0,
+      "evasive_accuracy_mean": 0.3586666666666667,
+      "evasive_accuracy_std": 0.02589294198125128,
+      "evasive_seed_ci95": [
+        0.3359705023309126,
+        0.3813628310024208
+      ],
+      "strong_evasive_accuracy_mean": 0.11500000000000002,
+      "strong_evasive_accuracy_std": 0.009128709291752772,
+      "strong_seed_ci95": [
+        0.1069983335069083,
+        0.12300166649309174
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "combined_robust",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9995555555555555,
+      "accuracy_std": 0.0008888888888888946,
+      "accuracy_seed_ci95": [
+        0.9987764100913956,
+        1.0
+      ],
+      "macro_f1_mean": 0.9995555506172291,
+      "evasive_accuracy_mean": 0.354,
+      "evasive_accuracy_std": 0.025961509971494344,
+      "evasive_seed_ci95": [
+        0.3312437331708384,
+        0.3767562668291616
+      ],
+      "strong_evasive_accuracy_mean": 0.05133333333333333,
+      "strong_evasive_accuracy_std": 0.013140268896284682,
+      "strong_seed_ci95": [
+        0.03981537981140361,
+        0.06285128685526305
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "combined_original",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9995555555555555,
+      "accuracy_std": 0.0008888888888888946,
+      "accuracy_seed_ci95": [
+        0.9987764100913956,
+        1.0
+      ],
+      "macro_f1_mean": 0.9995555506172291,
+      "evasive_accuracy_mean": 0.3473333333333333,
+      "evasive_accuracy_std": 0.031580584752872023,
+      "evasive_seed_ci95": [
+        0.31965173029690014,
+        0.3750149363697665
+      ],
+      "strong_evasive_accuracy_mean": 0.043666666666666666,
+      "strong_evasive_accuracy_std": 0.012622730819174328,
+      "strong_seed_ci95": [
+        0.03260235527071135,
+        0.054730978062621984
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "behaviour_plus_robust",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "accuracy_seed_ci95": [
+        1.0,
+        1.0
+      ],
+      "macro_f1_mean": 1.0,
+      "evasive_accuracy_mean": 0.27566666666666667,
+      "evasive_accuracy_std": 0.1368356678647786,
+      "evasive_seed_ci95": [
+        0.15572491547051315,
+        0.3956084178628202
+      ],
+      "strong_evasive_accuracy_mean": 0.13133333333333333,
+      "strong_evasive_accuracy_std": 0.12088286341192726,
+      "strong_seed_ci95": [
+        0.025374831771007855,
+        0.2372918348956588
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "behaviour_plus_robust",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9982222222222223,
+      "accuracy_std": 0.003555555555555534,
+      "accuracy_seed_ci95": [
+        0.9951056403655827,
+        1.0
+      ],
+      "macro_f1_mean": 0.9982219061166429,
+      "evasive_accuracy_mean": 0.17233333333333334,
+      "evasive_accuracy_std": 0.028099031220943465,
+      "evasive_seed_ci95": [
+        0.14770344651986128,
+        0.1969632201468054
+      ],
+      "strong_evasive_accuracy_mean": 0.035666666666666666,
+      "strong_evasive_accuracy_std": 0.008666666666666666,
+      "strong_seed_ci95": [
+        0.02806999839110738,
+        0.04326333494222595
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "timing_only",
+      "model": "logistic_regression",
+      "accuracy_mean": 0.9924444444444444,
+      "accuracy_std": 0.0030143688813889817,
+      "accuracy_seed_ci95": [
+        0.9898022336230504,
+        0.9950866552658383
+      ],
+      "macro_f1_mean": 0.9924484940156942,
+      "evasive_accuracy_mean": 0.020333333333333335,
+      "evasive_accuracy_std": 0.0019436506316151006,
+      "evasive_seed_ci95": [
+        0.018629648438107042,
+        0.022037018228559628
+      ],
+      "strong_evasive_accuracy_mean": 0.011,
+      "strong_evasive_accuracy_std": 0.0013333333333333337,
+      "strong_seed_ci95": [
+        0.00983128180376011,
+        0.01216871819623989
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "combined_original",
+      "model": "random_forest",
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "accuracy_seed_ci95": [
+        1.0,
+        1.0
+      ],
+      "macro_f1_mean": 1.0,
+      "evasive_accuracy_mean": 0.0016666666666666666,
+      "evasive_accuracy_std": 0.0025819888974716117,
+      "evasive_seed_ci95": [
+        0.0,
+        0.00392987972189
+      ],
+      "strong_evasive_accuracy_mean": 0.0023333333333333335,
+      "strong_evasive_accuracy_std": 0.001699673171197595,
+      "strong_seed_ci95": [
+        0.0008435041112037933,
+        0.003823162555462874
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "timing_only",
+      "model": "hist_gradient_boosting",
+      "accuracy_mean": 0.9991111111111112,
+      "accuracy_std": 0.0010886621079036418,
+      "accuracy_seed_ci95": [
+        0.9981568566998132,
+        1.0
+      ],
+      "macro_f1_mean": 0.9991111012344582,
+      "evasive_accuracy_mean": 0.0013333333333333335,
+      "evasive_accuracy_std": 0.0019436506316151002,
+      "evasive_seed_ci95": [
+        0.0,
+        0.0030370182285596255
+      ],
+      "strong_evasive_accuracy_mean": 0.0006666666666666668,
+      "strong_evasive_accuracy_std": 0.0013333333333333335,
+      "strong_seed_ci95": [
+        0.0,
+        0.001835384862906557
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "behaviour_plus_robust",
+      "model": "random_forest",
+      "accuracy_mean": 0.9995555555555555,
+      "accuracy_std": 0.0008888888888888946,
+      "accuracy_seed_ci95": [
+        0.9987764100913956,
+        1.0
+      ],
+      "macro_f1_mean": 0.9995555506172291,
+      "evasive_accuracy_mean": 0.0006666666666666668,
+      "evasive_accuracy_std": 0.0008164965809277261,
+      "evasive_seed_ci95": [
+        0.0,
+        0.0013823574751400838
+      ],
+      "strong_evasive_accuracy_mean": 0.001,
+      "strong_evasive_accuracy_std": 0.0008164965809277261,
+      "strong_seed_ci95": [
+        0.00028430919152658306,
+        0.0017156908084734169
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "timing_only",
+      "model": "soft_voting_ensemble",
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "accuracy_seed_ci95": [
+        1.0,
+        1.0
+      ],
+      "macro_f1_mean": 1.0,
+      "evasive_accuracy_mean": 0.0003333333333333334,
+      "evasive_accuracy_std": 0.0006666666666666668,
+      "evasive_seed_ci95": [
+        0.0,
+        0.0009176924314532785
+      ],
+      "strong_evasive_accuracy_mean": 0.0,
+      "strong_evasive_accuracy_std": 0.0,
+      "strong_seed_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "timing_only",
+      "model": "random_forest",
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "accuracy_seed_ci95": [
+        1.0,
+        1.0
+      ],
+      "macro_f1_mean": 1.0,
+      "evasive_accuracy_mean": 0.0,
+      "evasive_accuracy_std": 0.0,
+      "evasive_seed_ci95": [
+        0.0,
+        0.0
+      ],
+      "strong_evasive_accuracy_mean": 0.0,
+      "strong_evasive_accuracy_std": 0.0,
+      "strong_seed_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "regime": "standard",
+      "feature_set": "combined_robust",
+      "model": "random_forest",
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "accuracy_seed_ci95": [
+        1.0,
+        1.0
+      ],
+      "macro_f1_mean": 1.0,
+      "evasive_accuracy_mean": 0.0,
+      "evasive_accuracy_std": 0.0,
+      "evasive_seed_ci95": [
+        0.0,
+        0.0
+      ],
+      "strong_evasive_accuracy_mean": 0.0,
+      "strong_evasive_accuracy_std": 0.0,
+      "strong_seed_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "seed0_conditions": {
+    "B0_timing_lr_standard": {
+      "regime": "standard",
+      "feature_set": "timing_only",
+      "model": "logistic_regression",
+      "n_features": 11,
+      "n_train": 1350,
+      "fit_s": 0.42518870300000344,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 0.9911111111111112,
+        "correct": 446,
+        "predict_s_total": 0.0008504030001859064,
+        "predict_ms_per_trace": 0.0018897844448575699,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            4,
+            146
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.02,
+        "correct": 12,
+        "predict_s_total": 0.0015396750000036263,
+        "predict_ms_per_trace": 0.002566125000006044,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            9,
+            291
+          ],
+          [
+            297,
+            3
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.011666666666666667,
+        "correct": 7,
+        "predict_s_total": 0.0007006490000094345,
+        "predict_ms_per_trace": 0.0011677483333490575,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            7,
+            293
+          ],
+          [
+            300,
+            0
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "B1_behaviour_rf_standard": {
+      "regime": "standard",
+      "feature_set": "behaviour_only",
+      "model": "random_forest",
+      "n_features": 9,
+      "n_train": 1350,
+      "fit_s": 2.283955067000079,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 0.9555555555555556,
+        "correct": 430,
+        "predict_s_total": 0.11172170300005746,
+        "predict_ms_per_trace": 0.2482704511112388,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            140,
+            4,
+            6
+          ],
+          [
+            1,
+            149,
+            0
+          ],
+          [
+            9,
+            0,
+            141
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.965,
+        "correct": 579,
+        "predict_s_total": 0.10839396100027443,
+        "predict_ms_per_trace": 0.18065660166712405,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            289,
+            2
+          ],
+          [
+            0,
+            290
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.9666666666666667,
+        "correct": 580,
+        "predict_s_total": 0.19343014700007188,
+        "predict_ms_per_trace": 0.32238357833345316,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            295,
+            1
+          ],
+          [
+            0,
+            285
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "B2_combined_lr_standard": {
+      "regime": "standard",
+      "feature_set": "combined_original",
+      "model": "logistic_regression",
+      "n_features": 20,
+      "n_train": 1350,
+      "fit_s": 0.3719169979999606,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 1.0,
+        "correct": 450,
+        "predict_s_total": 0.0043933480001214775,
+        "predict_ms_per_trace": 0.009762995555825505,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            150
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.8633333333333333,
+        "correct": 518,
+        "predict_s_total": 0.000589302000207681,
+        "predict_ms_per_trace": 0.0009821700003461349,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            271,
+            29
+          ],
+          [
+            52,
+            247
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.6583333333333333,
+        "correct": 395,
+        "predict_s_total": 0.0005716159998883086,
+        "predict_ms_per_trace": 0.000952693333147181,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            269,
+            31
+          ],
+          [
+            65,
+            126
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "B3_combined_rf_standard": {
+      "regime": "standard",
+      "feature_set": "combined_original",
+      "model": "random_forest",
+      "n_features": 20,
+      "n_train": 1350,
+      "fit_s": 1.694913434999762,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 1.0,
+        "correct": 450,
+        "predict_s_total": 0.14766144600025655,
+        "predict_ms_per_trace": 0.3281365466672368,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            150
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.006666666666666667,
+        "correct": 4,
+        "predict_s_total": 0.1609348809997755,
+        "predict_ms_per_trace": 0.2682248016662925,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            4,
+            296
+          ],
+          [
+            294,
+            0
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.005,
+        "correct": 3,
+        "predict_s_total": 0.10730321700020795,
+        "predict_ms_per_trace": 0.17883869500034658,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            3,
+            297
+          ],
+          [
+            286,
+            0
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "P1_combined_robust_lr_standard": {
+      "regime": "standard",
+      "feature_set": "combined_robust",
+      "model": "logistic_regression",
+      "n_features": 49,
+      "n_train": 1350,
+      "fit_s": 0.10644561299977795,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 1.0,
+        "correct": 450,
+        "predict_s_total": 0.0009470380000493606,
+        "predict_ms_per_trace": 0.0021045288889985792,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            150
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.8933333333333333,
+        "correct": 536,
+        "predict_s_total": 0.0009684900001047936,
+        "predict_ms_per_trace": 0.001614150000174656,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            268,
+            32
+          ],
+          [
+            30,
+            268
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.7733333333333333,
+        "correct": 464,
+        "predict_s_total": 0.0008706540002094698,
+        "predict_ms_per_trace": 0.0014510900003491163,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            264,
+            36
+          ],
+          [
+            44,
+            200
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "P2_combined_lr_adversarial": {
+      "regime": "adversarial",
+      "feature_set": "combined_original",
+      "model": "logistic_regression",
+      "n_features": 20,
+      "n_train": 1950,
+      "fit_s": 0.10287648899975466,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 0.9977777777777778,
+        "correct": 449,
+        "predict_s_total": 0.0008999370002129581,
+        "predict_ms_per_trace": 0.0019998600004732404,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            1,
+            149
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.9916666666666667,
+        "correct": 595,
+        "predict_s_total": 0.0006044860001566121,
+        "predict_ms_per_trace": 0.001007476666927687,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            296,
+            4
+          ],
+          [
+            1,
+            299
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.9733333333333334,
+        "correct": 584,
+        "predict_s_total": 0.000555581999833521,
+        "predict_ms_per_trace": 0.0009259699997225349,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            298,
+            2
+          ],
+          [
+            1,
+            286
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "P3_behaviour_robust_ensemble_adversarial": {
+      "regime": "adversarial",
+      "feature_set": "behaviour_plus_robust",
+      "model": "soft_voting_ensemble",
+      "n_features": 38,
+      "n_train": 1950,
+      "fit_s": 88.50414025400005,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 0.9977777777777778,
+        "correct": 449,
+        "predict_s_total": 2.2831673480000063,
+        "predict_ms_per_trace": 5.073705217777792,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            149,
+            0,
+            1
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            150
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.9933333333333333,
+        "correct": 596,
+        "predict_s_total": 0.6668287050001709,
+        "predict_ms_per_trace": 1.1113811750002849,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            298,
+            2
+          ],
+          [
+            1,
+            298
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.9066666666666666,
+        "correct": 544,
+        "predict_s_total": 8.208145215000059,
+        "predict_ms_per_trace": 13.680242025000098,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            298,
+            2
+          ],
+          [
+            0,
+            246
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "P4_combined_robust_lr_adversarial": {
+      "regime": "adversarial",
+      "feature_set": "combined_robust",
+      "model": "logistic_regression",
+      "n_features": 49,
+      "n_train": 1950,
+      "fit_s": 0.1948565120001149,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 0.9977777777777778,
+        "correct": 449,
+        "predict_s_total": 0.000876623000294785,
+        "predict_ms_per_trace": 0.0019480511117661889,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            1,
+            149
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.995,
+        "correct": 597,
+        "predict_s_total": 0.0006129979997240298,
+        "predict_ms_per_trace": 0.001021663332873383,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            299,
+            1
+          ],
+          [
+            2,
+            298
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.9983333333333333,
+        "correct": 599,
+        "predict_s_total": 0.0005487210000865161,
+        "predict_ms_per_trace": 0.0009145350001441935,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            299,
+            1
+          ],
+          [
+            0,
+            300
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "P5_combined_robust_rf_adversarial": {
+      "regime": "adversarial",
+      "feature_set": "combined_robust",
+      "model": "random_forest",
+      "n_features": 49,
+      "n_train": 1950,
+      "fit_s": 4.693861334000303,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 1.0,
+        "correct": 450,
+        "predict_s_total": 0.11645367799974338,
+        "predict_ms_per_trace": 0.2587859511105408,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            150
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.9866666666666667,
+        "correct": 592,
+        "predict_s_total": 0.16465436999988015,
+        "predict_ms_per_trace": 0.27442394999980024,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            294,
+            6
+          ],
+          [
+            2,
+            298
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.9733333333333334,
+        "correct": 584,
+        "predict_s_total": 0.11138761199981673,
+        "predict_ms_per_trace": 0.18564601999969454,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            295,
+            5
+          ],
+          [
+            0,
+            289
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "P6_combined_robust_ensemble_adversarial": {
+      "regime": "adversarial",
+      "feature_set": "combined_robust",
+      "model": "soft_voting_ensemble",
+      "n_features": 49,
+      "n_train": 1950,
+      "fit_s": 84.20549394299996,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 0.9977777777777778,
+        "correct": 449,
+        "predict_s_total": 6.416950285999974,
+        "predict_ms_per_trace": 14.259889524444386,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            1,
+            149
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.995,
+        "correct": 597,
+        "predict_s_total": 4.3188126869999905,
+        "predict_ms_per_trace": 7.198021144999984,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            298,
+            2
+          ],
+          [
+            1,
+            299
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.9783333333333334,
+        "correct": 587,
+        "predict_s_total": 0.8874423930001285,
+        "predict_ms_per_trace": 1.4790706550002142,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            298,
+            2
+          ],
+          [
+            0,
+            289
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    },
+    "P7_combined_robust_hgb_adversarial": {
+      "regime": "adversarial",
+      "feature_set": "combined_robust",
+      "model": "hist_gradient_boosting",
+      "n_features": 49,
+      "n_train": 1950,
+      "fit_s": 128.59109270499994,
+      "normal_test": {
+        "n": 450,
+        "accuracy": 1.0,
+        "correct": 450,
+        "predict_s_total": 6.1668929110001045,
+        "predict_ms_per_trace": 13.70420646888912,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            150
+          ]
+        ],
+        "labels": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "evasive": {
+        "n": 600,
+        "accuracy": 0.9916666666666667,
+        "correct": 595,
+        "predict_s_total": 11.18614739099985,
+        "predict_ms_per_trace": 18.64357898499975,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            297,
+            3
+          ],
+          [
+            2,
+            298
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      },
+      "strong_evasive": {
+        "n": 600,
+        "accuracy": 0.9716666666666667,
+        "correct": 583,
+        "predict_s_total": 0.49851231100001314,
+        "predict_ms_per_trace": 0.8308538516666886,
+        "confusion_matrix_rows_true_5_6_or_4_5_6": [
+          [
+            298,
+            2
+          ],
+          [
+            0,
+            285
+          ]
+        ],
+        "labels": [
+          "5",
+          "6"
+        ]
+      }
+    }
+  },
+  "paired_mcnemar_vs_P4_holm": {
+    "evasive": [
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_B0_timing_lr_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "B0_timing_lr_standard",
+        "n_paired": 600,
+        "a_only_correct": 585,
+        "b_only_correct": 0,
+        "n_discordant": 585,
+        "exact_p": 1.5793650827938261e-176,
+        "holm_p": 1.4214285745144435e-175
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_B1_behaviour_rf_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "B1_behaviour_rf_standard",
+        "n_paired": 600,
+        "a_only_correct": 20,
+        "b_only_correct": 2,
+        "n_discordant": 22,
+        "exact_p": 0.00012111663818359375,
+        "holm_p": 0.0007266998291015625
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_B2_combined_lr_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "B2_combined_lr_standard",
+        "n_paired": 600,
+        "a_only_correct": 79,
+        "b_only_correct": 0,
+        "n_discordant": 79,
+        "exact_p": 3.308722450212111e-24,
+        "holm_p": 2.6469779601696886e-23
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_B3_combined_rf_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "B3_combined_rf_standard",
+        "n_paired": 600,
+        "a_only_correct": 593,
+        "b_only_correct": 0,
+        "n_discordant": 593,
+        "exact_p": 6.169394854663383e-179,
+        "holm_p": 6.169394854663383e-178
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P1_combined_robust_lr_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P1_combined_robust_lr_standard",
+        "n_paired": 600,
+        "a_only_correct": 61,
+        "b_only_correct": 0,
+        "n_discordant": 61,
+        "exact_p": 8.673617379884035e-19,
+        "holm_p": 6.071532165918825e-18
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P2_combined_lr_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P2_combined_lr_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 3,
+        "b_only_correct": 1,
+        "n_discordant": 4,
+        "exact_p": 0.625,
+        "holm_p": 1.0
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P3_behaviour_robust_ensemble_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P3_behaviour_robust_ensemble_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 3,
+        "b_only_correct": 2,
+        "n_discordant": 5,
+        "exact_p": 1.0,
+        "holm_p": 1.0
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P5_combined_robust_rf_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P5_combined_robust_rf_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 6,
+        "b_only_correct": 1,
+        "n_discordant": 7,
+        "exact_p": 0.125,
+        "holm_p": 0.625
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P6_combined_robust_ensemble_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P6_combined_robust_ensemble_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 2,
+        "b_only_correct": 2,
+        "n_discordant": 4,
+        "exact_p": 1.0,
+        "holm_p": 1.0
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P7_combined_robust_hgb_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P7_combined_robust_hgb_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 3,
+        "b_only_correct": 1,
+        "n_discordant": 4,
+        "exact_p": 0.625,
+        "holm_p": 1.0
+      }
+    ],
+    "strong_evasive": [
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_B0_timing_lr_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "B0_timing_lr_standard",
+        "n_paired": 600,
+        "a_only_correct": 592,
+        "b_only_correct": 0,
+        "n_discordant": 592,
+        "exact_p": 1.2338789709326767e-178,
+        "holm_p": 1.110491073839409e-177
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_B1_behaviour_rf_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "B1_behaviour_rf_standard",
+        "n_paired": 600,
+        "a_only_correct": 19,
+        "b_only_correct": 0,
+        "n_discordant": 19,
+        "exact_p": 3.814697265625e-06,
+        "holm_p": 1.9073486328125e-05
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_B2_combined_lr_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "B2_combined_lr_standard",
+        "n_paired": 600,
+        "a_only_correct": 204,
+        "b_only_correct": 0,
+        "n_discordant": 204,
+        "exact_p": 7.778769097326427e-62,
+        "holm_p": 6.223015277861142e-61
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_B3_combined_rf_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "B3_combined_rf_standard",
+        "n_paired": 600,
+        "a_only_correct": 596,
+        "b_only_correct": 0,
+        "n_discordant": 596,
+        "exact_p": 7.71174356832923e-180,
+        "holm_p": 7.711743568329229e-179
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P1_combined_robust_lr_standard",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P1_combined_robust_lr_standard",
+        "n_paired": 600,
+        "a_only_correct": 135,
+        "b_only_correct": 0,
+        "n_discordant": 135,
+        "exact_p": 4.591774807899561e-41,
+        "holm_p": 3.2142423655296924e-40
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P2_combined_lr_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P2_combined_lr_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 15,
+        "b_only_correct": 0,
+        "n_discordant": 15,
+        "exact_p": 6.103515625e-05,
+        "holm_p": 0.00018310546875
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P3_behaviour_robust_ensemble_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P3_behaviour_robust_ensemble_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 55,
+        "b_only_correct": 0,
+        "n_discordant": 55,
+        "exact_p": 5.551115123125783e-17,
+        "holm_p": 3.3306690738754696e-16
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P5_combined_robust_rf_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P5_combined_robust_rf_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 15,
+        "b_only_correct": 0,
+        "n_discordant": 15,
+        "exact_p": 6.103515625e-05,
+        "holm_p": 0.00018310546875
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P6_combined_robust_ensemble_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P6_combined_robust_ensemble_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 12,
+        "b_only_correct": 0,
+        "n_discordant": 12,
+        "exact_p": 0.00048828125,
+        "holm_p": 0.00048828125
+      },
+      {
+        "pair": "P4_combined_robust_lr_adversarial_vs_P7_combined_robust_hgb_adversarial",
+        "a": "P4_combined_robust_lr_adversarial",
+        "b": "P7_combined_robust_hgb_adversarial",
+        "n_paired": 600,
+        "a_only_correct": 16,
+        "b_only_correct": 0,
+        "n_discordant": 16,
+        "exact_p": 3.0517578125e-05,
+        "holm_p": 0.0001220703125
+      }
+    ]
+  },
+  "calibration_check": {
+    "uncalibrated": {
+      "evasive_accuracy": 0.9943333333333333,
+      "evasive_log_loss": 0.035402783025280146
+    },
+    "calibrated": {
+      "evasive_accuracy": 0.9926666666666666,
+      "evasive_log_loss": 0.03633415052838793
+    }
+  },
+  "dataset": {
+    "traces_per_class": 600,
+    "classes": [
+      "4",
+      "5",
+      "6"
+    ],
+    "evasive_test_per_variant": 300,
+    "evasive_train_per_variant": 300,
+    "strong_evasive_per_variant": 300,
+    "seeds": {
+      "normal": 42,
+      "evasive_test": 123,
+      "evasive_train": 999,
+      "strong_evasive": 2024
+    },
+    "note": "all data simulated; evasive train parameters differ from evasive test; no test set trained on"
+  }
+}
