@@ -1,49 +1,112 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agent Attribution by Malahil Ghauri</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:ui-monospace,Menlo,monospace;background:#0d0716;color:#f1eaff;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;background-image:radial-gradient(circle at 82% 12%,transparent 0 90px,#a855f733 91px 93px,transparent 94px 150px,#ec48992b 151px 153px,transparent 154px);pointer-events:none}
-.glow{position:fixed;width:46vw;height:46vw;border-radius:50%;filter:blur(100px);opacity:.32;pointer-events:none;animation:drift 13s ease-in-out infinite alternate}
-.g1{background:#a855f7;right:-14vw;top:-16vw}.g2{background:#ec4899;left:-18vw;bottom:-22vw;animation-delay:-6s}
-@keyframes drift{to{transform:translate(-5vw,5vh) scale(1.14)}}
-main{position:relative;max-width:1160px;margin:auto;padding:30px 22px 72px}
-.top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#b7a6d9;font-size:13px;letter-spacing:.13em;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;padding:52px 0 30px}
-h1{font-size:clamp(44px,7vw,82px);line-height:.96;margin:0 0 16px}h1 em{font-style:normal;color:#a855f7}
-.tag{font-size:clamp(19px,2.6vw,27px);line-height:1.45;color:#b7a6d9;margin:0}
-.scene{background:#1a1030dd;border:2px solid #a855f755;border-radius:28px;padding:20px;box-shadow:0 28px 70px #a855f730;animation:float 6s ease-in-out infinite}
-.scene svg{width:100%;height:auto;display:block}.scene p{text-align:center;font-weight:700;color:#a855f7;margin:8px 0 2px;font-size:18px}
-@keyframes float{50%{transform:translateY(-8px)}}
-.dash{stroke-dasharray:14 10;animation:dash 2.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-48}}
-.pulse{transform-origin:center;animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}
-.spin{transform-origin:160px 155px;animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.tilt{transform-origin:160px 120px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{50%{transform:rotate(3deg)}}
-.rise{transform-origin:bottom;animation:rise 2.8s ease-in-out infinite}@keyframes rise{50%{transform:scaleY(.82)}}
-.scan{animation:scan 3.4s ease-in-out infinite}@keyframes scan{50%{transform:translateY(165px)}}
-.q{padding:24px;border-left:7px solid #ec4899;background:#1a1030dd;border-radius:28px;font-size:19px;line-height:1.65}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin:26px 0}
-.card{padding:22px;background:#1a1030dd;border:1px solid #a855f744;border-top:7px solid var(--c);border-radius:28px;transition:.3s}
-.card:hover{transform:translateY(-7px) rotate(-.5deg);box-shadow:0 22px 48px #a855f733}
-.card span{color:#b7a6d9;text-transform:uppercase;letter-spacing:.1em;font-size:12px}.card strong{display:block;font-size:34px;margin:10px 0 6px;color:var(--c)}.card small{color:#b7a6d9;font-size:15px}
-h2{font-size:34px;margin:42px 0 18px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.step{padding:22px;border-radius:28px;background:linear-gradient(150deg,var(--c),#ec4899);color:#fff;min-height:145px;transition:.3s}
-.step:hover{transform:translateY(-6px) scale(1.02)}.step b{font-size:42px;opacity:.55}.step h3{font-size:22px;margin:10px 0 0}
-table{width:100%;border-collapse:collapse;background:#1a1030dd;border-radius:28px;overflow:hidden}
-th,td{padding:16px;text-align:left;border-bottom:1px solid #a855f733}th{background:#a855f7;color:#fff}tr:hover td{background:#ec489918}
-.limit{margin-top:34px;padding:22px;border:2px dashed #38bdf8;background:#1a1030dd;border-radius:28px;line-height:1.65}
-footer{margin-top:42px;color:#b7a6d9;line-height:1.7}footer a{color:#a855f7;font-weight:700}
-.reveal{opacity:0;transform:translateY(24px);transition:.75s}.reveal.on{opacity:1;transform:none}
-@media(max-width:760px){.hero{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head><body><div class="glow g1"></div><div class="glow g2"></div><main>
-<div class="top"><span>Malahil Ghauri</span><span>BS Artificial Intelligence student</span><span>Measured results, honest limits</span></div>
-<section class="hero"><div><h1>Agent Attribution</h1><p class="tag">Timing fingerprints for hijacked and human steered agents.</p></div>
-<div class="scene"><svg viewBox="0 0 320 310" role="img" aria-label="fingerprint illustration"><path class="dash" d="M70 250 C40 150 90 55 160 55 C235 55 275 155 245 250" stroke="#a855f7" fill="none" stroke-width="4"/><path class="dash" d="M88 250 C50 150 106 55 160 55 C235 55 263 155 229 250" stroke="#ec4899" fill="none" stroke-width="4"/><path class="dash" d="M106 250 C60 150 122 55 160 55 C235 55 251 155 213 250" stroke="#38bdf8" fill="none" stroke-width="4"/><path class="dash" d="M124 250 C70 150 138 55 160 55 C235 55 239 155 197 250" stroke="#a855f7" fill="none" stroke-width="4"/><path class="dash" d="M142 250 C80 150 154 55 160 55 C235 55 227 155 181 250" stroke="#ec4899" fill="none" stroke-width="4"/><path class="dash" d="M160 250 C90 150 170 55 160 55 C235 55 215 155 165 250" stroke="#38bdf8" fill="none" stroke-width="4"/></svg><p>Timing leaves a fingerprint</p></div></section>
-<section class="q reveal"><b>Research question.</b> Can timing alone tell whether an agent is being steered by a human or hijacked by injected instructions?</section>
-<section class="grid reveal"><article class="card" style="--c:#a855f7"><span>P4 evasive detection</span><strong>0.996</strong><small>simulated</small></article><article class="card" style="--c:#ec4899"><span>Baseline B0</span><strong>0.020</strong><small>simulated</small></article><article class="card" style="--c:#38bdf8"><span>Signal</span><strong>Timing</strong><small>no content reading</small></article><article class="card" style="--c:#a855f7"><span>Status</span><strong>Submitted</strong><small>Apart Research Sprint</small></article></section>
-<h2 class="reveal">How it works</h2><section class="steps reveal"><article class="step" style="--c:#a855f7"><b>01</b><h3>Capture timing</h3></article><article class="step" style="--c:#ec4899"><b>02</b><h3>Build fingerprint</h3></article><article class="step" style="--c:#38bdf8"><b>03</b><h3>Compare patterns</h3></article><article class="step" style="--c:#a855f7"><b>04</b><h3>Flag attribution</h3></article></section>
-<h2 class="reveal">Measured comparison</h2><section class="reveal"><table><tr><th>Method or set</th><th>Result</th><th>Reading</th></tr><tr><td>P4 timing fingerprint</td><td><b>0.996</b></td><td>Simulated evasive set</td></tr><tr><td>B0 baseline</td><td><b>0.020</b></td><td>Same frozen set</td></tr></table></section>
-<section class="limit reveal"><b>Honest limits.</b> Simulated data, labelled everywhere. Judging was in progress and results were not published early.</section>
-<footer>Built and measured by Malahil Ghauri, BS AI student at The Islamia University of Bahawalpur. Code, docs, claims ledger and reproduction notes live in the repository.<br>
-<a href="https://github.com/malahilghauri-design/apart-sprint-agent-attribution">github.com/malahilghauri-design/apart-sprint-agent-attribution</a></footer></main>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
-</body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timing Fingerprints — Malahil Ghauri</title>
+<meta name="description" content="Simulated study: timing fingerprints collapse under evasion; robust features plus adversarial training held. All data simulated.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Palatino Linotype',Palatino,Georgia,serif;background:#160f24;color:#f1eafd;line-height:1.65}
+.skip{position:absolute;left:-9999px;top:0;background:#6ee7b7;color:#052e1f;padding:10px 16px;z-index:20;font-weight:700}.skip:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid #fbbf24;outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:0;z-index:10;background:#160f24f2;display:flex;gap:20px;flex-wrap:wrap;padding:13px 24px;border-bottom:1px solid #3b2a63;font-family:Verdana,Geneva,sans-serif;font-size:13px}
+nav b{color:#6ee7b7}nav a{color:#cfc2f2;text-decoration:none}nav a:hover{color:#fff;text-decoration:underline}
+main{max-width:1080px;margin:auto;padding:30px 22px 70px}
+.eyebrow{font-family:Verdana,Geneva,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:#fbbf24;font-weight:700}
+h1{font-size:clamp(38px,6.5vw,64px);margin:8px 0;line-height:1.06}h1 em{font-style:italic;color:#6ee7b7}h2{font-size:30px;margin-top:50px}
+.sim{background:#2a1c08;border:1px solid #fbbf24;border-radius:14px;padding:16px 18px;color:#fde9bd}
+.traceBox{background:linear-gradient(160deg,#221540,#123126);border:1px solid #3b2a63;border-radius:22px;padding:20px 22px;margin-top:24px}
+.traceBox svg{width:100%;height:auto;display:block}
+.pulseDot{animation:pd 2.2s ease-in-out infinite}@keyframes pd{50%{opacity:.2}}
+.draw{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 5s linear infinite}@keyframes draw{to{stroke-dashoffset:-700}}
+.btns{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0;font-family:Verdana,Geneva,sans-serif}
+button{font:inherit;font-size:13px;padding:9px 14px;border:1px solid #55408f;background:#221540;color:#f1eafd;border-radius:999px;cursor:pointer}
+button:hover{border-color:#6ee7b7}button[aria-pressed="true"]{background:#6ee7b7;color:#052e1f;font-weight:700;border-color:#6ee7b7}
+.panel{background:#1e1436;border:1px solid #3b2a63;border-radius:18px;padding:22px}
+.big{font-size:44px;font-weight:700;color:#6ee7b7;line-height:1}
+.barRow{display:grid;grid-template-columns:170px 1fr 64px;gap:12px;align-items:center;margin:9px 0;font-size:14px;font-family:Verdana,Geneva,sans-serif}
+.track{background:#2c1e52;border-radius:999px;height:16px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#a78bfa,#6ee7b7);border-radius:999px;transition:width .6s ease}
+.wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#1e1436;font-size:14px;font-family:Verdana,Geneva,sans-serif}
+th,td{padding:11px 12px;text-align:left;border-bottom:1px solid #3b2a63}th{background:#123126;color:#d1fae5}tbody tr:hover{background:#271a4a}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:24px}
+.card{background:#1e1436;border:1px solid #3b2a63;border-radius:16px;padding:18px}.card b{display:block;font-size:30px;color:#fbbf24}.card span{color:#bdb0e6;font-size:14px}
+.limit{background:#241118;border:1px dashed #fb7185;border-radius:18px;padding:20px 22px}
+footer{margin-top:44px;color:#bdb0e6}footer a{color:#6ee7b7;font-weight:700}
+@media(max-width:760px){.barRow{grid-template-columns:110px 1fr 56px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.draw{stroke-dashoffset:0}html{scroll-behavior:auto}}
+</style></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<nav aria-label="Page sections"><b>Timing Fingerprints</b><a href="#explorer">Condition explorer</a><a href="#table">Comparison</a><a href="#cost">Cost</a><a href="#limits">Limits</a></nav>
+<main id="main">
+<p class="eyebrow">Apart Research Sprint · Rogue AI track · Simulated data throughout</p>
+<h1>Timing fingerprints <em>collapse</em> under evasion.</h1>
+<p>Can timing and behaviour signals tell a hijacked agent from a human-steered agent, once both change their timing on purpose? In simulation, timing-only attribution fell from 0.992 normal accuracy to 0.020 evasive accuracy. Robust features plus adversarial training (P4) held at 0.996 evasive and 0.998 strong evasive accuracy.</p>
+<p class="sim"><strong>All data in this project is simulated.</strong> No real agent, user, or incident data is used anywhere. Every number on this page describes simulated traces only and must not be read as real-world performance.</p>
+<div class="traceBox" aria-hidden="true"><svg viewBox="0 0 640 170">
+<path class="draw" d="M8 130 H70 V60 H120 V130 H180 V45 H235 V130 H300 V75 H350 V130 H420 V35 H475 V130 H540 V65 H632" fill="none" stroke="#6ee7b7" stroke-width="3"/>
+<path d="M8 150 C90 118 150 158 230 132 C310 106 380 156 460 130 C530 108 590 142 632 126" fill="none" stroke="#a78bfa" stroke-width="3" opacity=".85"/>
+<circle class="pulseDot" cx="180" cy="45" r="7" fill="#fbbf24"/><circle class="pulseDot" cx="420" cy="35" r="7" fill="#fb7185"/>
+<text x="8" y="24" fill="#d1fae5" font-size="14">machine-regular gaps</text><text x="430" y="164" fill="#cfc2f2" font-size="14">human-like delays</text>
+</svg></div>
+
+<div class="cards">
+<article class="card"><b>0.992 → 0.020</b><span>B0 timing-only, normal to evasive accuracy, simulated</span></article>
+<article class="card"><b>0.998</b><span>P4 strong evasive accuracy, best simulated setup, five split seeds</span></article>
+<article class="card"><b>11 conditions</b><span>B0 to P7, plus all 40 setups in the comparison file</span></article>
+<article class="card"><b>3 / 600</b><span>P4 evasive errors at split seed 0; 1 strong evasive error in 600</span></article>
+</div>
+
+<h2 id="explorer">Explore each condition under evasion</h2>
+<p>Choose a test regime, then a condition. Accuracies are means over five split seeds on simulated traces: normal test 450 traces per seed, evasive and strong evasive 600 traces each.</p>
+<div class="btns" id="regimeBtns" role="group" aria-label="Choose a test regime"></div>
+<div class="btns" id="condBtns" role="group" aria-label="Choose a condition"></div>
+<div class="panel" aria-live="polite" id="panel"></div>
+
+<h2 id="table">Model and method comparison, simulated</h2>
+<div class="wrap"><table><caption>Five split seeds. Intervals are seed-based 95 percent intervals.</caption>
+<thead><tr><th>Condition</th><th>Normal</th><th>Evasive</th><th>Strong evasive</th></tr></thead>
+<tbody id="tbody"></tbody></table></div>
+<p>Paired exact McNemar tests against P4 on the same 600 simulated traces, Holm corrected: on strong evasive traces P4 beat every other condition (Holm p at most 0.00049). On evasive traces P4 against P2, P3, P5, P6, and P7 was not significant after correction.</p>
+
+<h2 id="cost">What each condition costs, split seed 0</h2>
+<div class="wrap"><table><caption>Fit and predict cost measured on the shared CPU run machine. Feature extraction: 2.50 ms per simulated trace over 3,600 traces.</caption>
+<thead><tr><th>Condition</th><th>Fit seconds</th><th>Predict ms per trace</th><th>Evasive correct of 600</th><th>Strong evasive correct of 600</th></tr></thead>
+<tbody id="costBody"></tbody></table></div>
+<p>P4 is both the most accurate simulated setup and one of the cheapest to fit and run. The ensembles and histogram gradient boosting cost far more fit time and scored lower on the strong evasive test.</p>
+
+<h2 id="limits">Honest limits</h2>
+<section class="limit"><ul>
+<li>Everything is simulated. Near-perfect in-distribution scores mostly show the classes were simulated differently, not that the real problem is solved.</li>
+<li>Evasive variants only change timing. A real adaptive actor could also mimic behaviour, which would attack the robust feature set too.</li>
+<li>Only actor types 4, 5, and 6 are modelled, with short traces of 40 to 80 actions. No real incident traces were available to validate against.</li>
+<li>Failure mode: B0 evasive errors are actor swaps, 291 of 300 simulated type 5 traces called type 6, and 297 of 300 type 6 called type 5. Reproduce: <code>python src/train.py</code>, <code>python scripts/run_stats.py</code>, <code>python -m pytest tests/</code>.</li>
+</ul></section>
+<footer>By Malahil Ghauri, BS Artificial Intelligence, The Islamia University of Bahawalpur. Claims ledger, metrics, and reproducibility notes live in the repository.<br>
+<a href="https://github.com/malahilghauri-design/apart-sprint-agent-attribution">github.com/malahilghauri-design/apart-sprint-agent-attribution</a></footer>
+</main>
+<script>
+var DATA=[
+{id:"B0",name:"Timing only, logistic regression",n:0.992,nci:"0.990 to 0.995",e:0.020,eci:"0.019 to 0.022",s:0.011,sci:"0.010 to 0.012",fit:"0.43",pred:"0.003",ec:12,sc:7},
+{id:"B1",name:"Behaviour only, random forest",n:0.953,nci:"0.947 to 0.959",e:0.958,eci:"0.954 to 0.962",s:0.966,sci:"0.965 to 0.967",fit:"2.28",pred:"0.181",ec:579,sc:580},
+{id:"B2",name:"Combined, logistic regression",n:0.999,nci:"0.997 to 1.000",e:0.872,eci:"0.854 to 0.890",s:0.656,sci:"0.627 to 0.685",fit:"0.37",pred:"0.001",ec:518,sc:395},
+{id:"B3",name:"Combined, random forest",n:1.000,nci:"1.000 to 1.000",e:0.002,eci:"0.000 to 0.004",s:0.002,sci:"0.001 to 0.004",fit:"1.69",pred:"0.268",ec:4,sc:3},
+{id:"P1",name:"Robust features, standard training",n:1.000,nci:"0.999 to 1.000",e:0.891,eci:"0.876 to 0.906",s:0.758,sci:"0.726 to 0.790",fit:"0.11",pred:"0.002",ec:536,sc:464},
+{id:"P2",name:"Combined, adversarial training",n:0.996,nci:"0.994 to 0.999",e:0.993,eci:"0.991 to 0.994",s:0.975,sci:"0.974 to 0.976",fit:"0.10",pred:"0.001",ec:595,sc:584},
+{id:"P3",name:"Behaviour robust ensemble, adversarial",n:0.998,nci:"0.997 to 0.999",e:0.994,eci:"0.994 to 0.995",s:0.909,sci:"0.900 to 0.917",fit:"88.50",pred:"1.111",ec:596,sc:544},
+{id:"P4",name:"Robust logistic regression, adversarial",n:0.997,nci:"0.995 to 1.000",e:0.996,eci:"0.995 to 0.997",s:0.998,sci:"0.997 to 0.998",fit:"0.19",pred:"0.001",ec:597,sc:599},
+{id:"P5",name:"Robust random forest, adversarial",n:0.996,nci:"0.993 to 0.999",e:0.986,eci:"0.983 to 0.988",s:0.972,sci:"0.971 to 0.973",fit:"4.69",pred:"0.274",ec:592,sc:584},
+{id:"P6",name:"Robust ensemble, adversarial",n:0.999,nci:"0.998 to 1.000",e:0.994,eci:"0.994 to 0.995",s:0.979,sci:"0.979 to 0.980",fit:"84.21",pred:"7.198",ec:597,sc:587},
+{id:"P7",name:"Robust histogram gradient boosting, adversarial",n:1.000,nci:"0.999 to 1.000",e:0.992,eci:"0.991 to 0.993",s:0.973,sci:"0.971 to 0.974",fit:"128.59",pred:"18.644",ec:595,sc:583}];
+var REGIMES=[{key:"n",ci:"nci",label:"Normal"},{key:"e",ci:"eci",label:"Evasive"},{key:"s",ci:"sci",label:"Strong evasive"}];
+var regime=1,cond=7;
+var panel=document.getElementById("panel"),rb=document.getElementById("regimeBtns"),cb=document.getElementById("condBtns");
+function render(){
+  Array.prototype.forEach.call(rb.children,function(b,j){b.setAttribute("aria-pressed",j===regime?"true":"false");});
+  Array.prototype.forEach.call(cb.children,function(b,j){b.setAttribute("aria-pressed",j===cond?"true":"false");});
+  var d=DATA[cond],g=REGIMES[regime],v=d[g.key];
+  var bars=DATA.map(function(x){return "<div class='barRow'><span><strong>"+x.id+"</strong></span><div class='track'><div class='fill' style='width:"+(x[g.key]*100)+"%'></div></div><span>"+x[g.key].toFixed(3)+"</span></div>";}).join("");
+  panel.innerHTML="<p class='big'>"+v.toFixed(3)+"</p><p><strong>"+d.id+" — "+d.name+"</strong>, "+g.label.toLowerCase()+" accuracy on simulated traces, 95 percent interval "+d[g.ci]+". Fit "+d.fit+" seconds, predict "+d.pred+" ms per trace at split seed 0.</p>"+bars;
+}
+REGIMES.forEach(function(g,i){var b=document.createElement("button");b.type="button";b.textContent=g.label;b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){regime=i;render();});rb.appendChild(b);});
+DATA.forEach(function(d,i){var b=document.createElement("button");b.type="button";b.textContent=d.id;b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){cond=i;render();});cb.appendChild(b);});
+render();
+document.getElementById("tbody").innerHTML=DATA.map(function(d){return "<tr><td><strong>"+d.id+"</strong> "+d.name+"</td><td>"+d.n.toFixed(3)+" ("+d.nci+")</td><td>"+d.e.toFixed(3)+" ("+d.eci+")</td><td>"+d.s.toFixed(3)+" ("+d.sci+")</td></tr>";}).join("");
+document.getElementById("costBody").innerHTML=DATA.map(function(d){return "<tr><td><strong>"+d.id+"</strong> "+d.name+"</td><td>"+d.fit+"</td><td>"+d.pred+"</td><td>"+d.ec+"</td><td>"+d.sc+"</td></tr>";}).join("");
+</script></body></html>
